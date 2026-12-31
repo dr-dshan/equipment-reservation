@@ -45,8 +45,8 @@ export default function LoginPage() {
       </section>
       <section className="card">
         <form onSubmit={submit} className="grid">
-          <div className="field full"><label>Email</label><input type="email" required value={email} onChange={e=>setEmail(e.target.value)} /></div>
-          <div className="field full"><label>Password</label><input type="password" required value={password} onChange={e=>setPassword(e.target.value)} /></div>
+          <div className="field full"><label htmlFor="login-email">Email</label><input id="login-email" type="email" autoComplete="username" required value={email} onChange={e=>setEmail(e.target.value)} /></div>
+          <div className="field full"><label htmlFor="login-password">Password</label><input id="login-password" type="password" autoComplete="current-password" required value={password} onChange={e=>setPassword(e.target.value)} /></div>
           {err && <div className="error full">{err}</div>}
           <div className="actions full"><Link className="btn" href="/signup">Create account</Link><Link className="btn" href="/forgot-password">Forgot password?</Link><button className="btn primary">Log in</button></div>
         </form>
